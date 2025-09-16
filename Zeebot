@@ -1,0 +1,172 @@
+╔═════════◇◆◇═════════╗  
+├▢ 𝗡𝗔𝗠𝗘: 🌐Zeebot -𝐕𝗨𝗟𝗧𝗥𝗔 ❤️‍🔥  
+├▢ *𝗢𝗪𝗡𝗘𝗥: Zion 😏😜🥴*  
+├▢ 𝗧𝗜𝗠𝗘: 9/16/2025, 1:09:02 PM  
+├▢ 𝗥𝗨𝗡𝗧𝗜𝗠𝗘: 25h 31m 12s  
+├▢ 𝗣𝗜𝗡𝗚: 1 ms ⚡  
+├▢ 𝗩𝗘𝗥𝗦𝗜𝗢𝗡: v12.0.0-Ultimate 🚀  
+╚═════════◇◆◇═════════╝  
+
+📌 𝗙𝗘𝗔𝗧𝗨𝗥𝗘 𝗦𝗘𝗧  
+
+┏❐═══════════════════╗  
+┃     𝗦𝗬𝗦𝗧𝗘𝗠 🔧  
+╠────────────────────╣  
+┃├▢ .menu → Show all features  
+┃├▢ .alive → Check if bot is running  
+┃├▢ .ping → Test bot response speed  
+┃├▢ .uptime → Show uptime  
+┃├▢ .runtime → Show runtime details  
+┃├▢ .about → Bot info & credits  
+┃├▢ .update → Auto-update bot [NEW]  
+┃├▢ .restart → Restart bot [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗔𝗜 🤖  
+╠────────────────────╣  
+┃├▢ .gpt [query] → ChatGPT response  
+┃├▢ .gemini [query] → Google Gemini AI  
+┃├▢ .dalle [prompt] → Generate image  
+┃├▢ .flux [prompt] → AI concept art  
+┃├▢ .imagine [prompt] → Text-to-image  
+┃├▢ .tts [text] → Text-to-speech  
+┃├▢ .voiceai [text] → Celebrity voice [NEW]  
+┃├▢ .summarize [link/text] → AI summary [NEW]  
+┃├▢ .explain [topic] → AI explainer [NEW]  
+┃├▢ .quizai → AI-generated quiz [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗚𝗥𝗢𝗨𝗣 👬  
+╠────────────────────╣  
+┃├▢ .ban → Ban user  
+┃├▢ .unban → Unban user  
+┃├▢ .promote → Promote to admin  
+┃├▢ .demote → Demote admin  
+┃├▢ .mute → Mute group  
+┃├▢ .unmute → Unmute group  
+┃├▢ .kick → Remove member  
+┃├▢ .tagall → Tag everyone  
+┃├▢ .admins → Show admins  
+┃├▢ .welcome → Enable welcome msg  
+┃├▢ .goodbye → Enable goodbye msg  
+┃├▢ .antilink → Block spam links  
+┃├▢ .antibadword → Block bad words  
+┃├▢ .poll [question|options] → Create poll [NEW]  
+┃├▢ .vote → Cast vote [NEW]  
+┃├▢ .event [set reminder] → Group event [NEW]  
+┃├▢ .schedule [msg|time] → Scheduled msg [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗘𝗡𝗧𝗘𝗥𝗧𝗔𝗜𝗡𝗠𝗘𝗡𝗧 🎭  
+╠────────────────────╣  
+┃├▢ .joke → Random joke  
+┃├▢ .quote → Random quote  
+┃├▢ .fact → Random fact  
+┃├▢ .truth → Truth game  
+┃├▢ .dare → Dare game  
+┃├▢ .tictactoe → Play XO  
+┃├▢ .hangman → Word game  
+┃├▢ .trivia → Quiz  
+┃├▢ .8ball → Magic 8-ball  
+┃├▢ .roast [name] → Funny roast [NEW]  
+┃├▢ .pickup → Random pickup line [NEW]  
+┃├▢ .horoscope [sign] → Daily zodiac [NEW]  
+┃├▢ .riddle → Riddle game [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗧𝗢𝗢𝗟𝗦 ⚙️  
+╠────────────────────╣  
+┃├▢ .weather [city] → Weather report  
+┃├▢ .news → Latest headlines  
+┃├▢ .translate [lang] → Translate text  
+┃├▢ .shorturl [link] → Shorten URL  
+┃├▢ .qrcode [text] → Generate QR  
+┃├▢ .calculator [exp] → Math solver [NEW]  
+┃├▢ .dictionary [word] → Meaning [NEW]  
+┃├▢ .currency [USD/NGN] → Convert [NEW]  
+┃├▢ .remind [task|time] → Reminder [NEW]  
+┃├▢ .alarm [time] → Alarm ping [NEW]  
+┃├▢ .note [save text] → Save notes [NEW]  
+┃├▢ .notes → Show saved notes [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗗𝗢𝗪𝗡𝗟𝗢𝗔𝗗𝗘𝗥 📥  
+╠────────────────────╣  
+┃├▢ .play [song] → YouTube play  
+┃├▢ .ytmp3 [link] → YouTube to mp3  
+┃├▢ .ytmp4 [link] → YouTube to mp4  
+┃├▢ .tiktok [link] → TikTok video  
+┃├▢ .instagram [link] → Insta reel  
+┃├▢ .facebook [link] → FB video  
+┃├▢ .twitter [link] → Twitter video [NEW]  
+┃├▢ .spotify [song] → Spotify lyrics [NEW]  
+┃├▢ .soundcloud [song] → Download track [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗙𝗨𝗡 💫  
+╠────────────────────╣  
+┃├▢ .flirt → Random flirt line  
+┃├▢ .compliment → Sweet line  
+┃├▢ .insult → Savage insult  
+┃├▢ .ship [A|B] → Matchmaking %  
+┃├▢ .meme → Random meme  
+┃├▢ .gif [tag] → Random GIF [NEW]  
+┃├▢ .animequote → Anime quote [NEW]  
+┃├▢ .wallpaper → Random wallpaper [NEW]  
+┃├▢ .story → AI short story [NEW]  
+┃├▢ .roleplay → RP mode [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗦𝗘𝗖𝗨𝗥𝗜𝗧𝗬 🛡  
+╠────────────────────╣  
+┃├▢ .antidelete → Recover deleted msgs  
+┃├▢ .anticall → Block calls  
+┃├▢ .pmpermit → DM approval system  
+┃├▢ .block → Block user  
+┃├▢ .unblock → Unblock user  
+┃├▢ .firewall [on/off] → Bot firewall [NEW]  
+┃├▢ .blacklist [add/remove] → Blacklist words [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗗𝗘𝗦𝗜𝗚𝗡 🎨  
+╠────────────────────╣  
+┃├▢ .sticker → Image → sticker  
+┃├▢ .take [pack|author] → Sticker pack  
+┃├▢ .emojimix [emoji1+emoji2] → Mix emojis  
+┃├▢ .blur → Blur sticker  
+┃├▢ .fire → Fire text  
+┃├▢ .neon → Neon text  
+┃├▢ .matrix → Matrix style  
+┃├▢ .sand → Sand art  
+┃├▢ .animepfp → Random anime pfp [NEW]  
+┃├▢ .logo [name] → Custom logo [NEW]  
+┗❐═══════════════════╝  
+
+┏❐═══════════════════╗  
+┃     𝗗𝗘𝗩 & 𝗚𝗜𝗧 📜  
+╠────────────────────╣  
+┃├▢ .git [repo] → Get repo  
+┃├▢ .github [user] → Profile info  
+┃├▢ .repo → Bot repo  
+┃├▢ .script → Current script  
+┃├▢ .deploy → Deploy instructions [NEW]  
+┃├▢ .status → Bot server status [NEW]  
+┗❐═══════════════════╝  
+
+📌 𝗧𝗥𝗜𝗚𝗚𝗘𝗥𝗦  
+- Responds to commands (prefix `.`)  
+- Auto-greets new members  
+- Restores deleted messages  
+- Sends daily news/weather updates  
+- Reminds tasks/events automatically  
+
+✅ Summary:  
+Zeebot-VULTᖇA is the **ultimate multi-device WhatsApp AI bot** ⚡. Packed with **over 100 commands**, super-fast response (1ms ping), **AI brains + group control + entertainment + dev tools**, and auto-triggered smart features. 🚀🔥
